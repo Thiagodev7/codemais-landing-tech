@@ -1,6 +1,11 @@
 /** @type {import('next').NextConfig} */
-const nextConfig = {
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+export default {
   reactStrictMode: true,
-  images: { formats: ['image/avif','image/webp'] },
+  output: "export",
+  trailingSlash: true,
+  basePath,
+  assetPrefix: basePath ? `${basePath}/` : undefined,
+  images: { unoptimized: true, formats: ["image/avif","image/webp"] },
 };
-export default nextConfig;
