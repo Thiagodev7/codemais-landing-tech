@@ -1,0 +1,15 @@
+:root {
+  color-scheme: dark;
+}
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(255,255,255,0.06) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255,255,255,0.06) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.noise { position:absolute; inset:0; pointer-events:none; opacity:.08; mix-blend-mode:soft-light }
+.glass { backdrop-filter: blur(10px); background: rgba(16,24,35,0.55); border: 1px solid rgba(255,255,255,0.06); }
+.border-neon { position:relative; }
+.border-neon::before { content:""; position:absolute; inset:-1px; border-radius:inherit; z-index:-1;
+  background: conic-gradient(from 180deg,#1E8D8D,#1FA277,#23384B,#1E8D8D); filter: blur(0.6px); opacity:.9; }
+.gradient-text { background: linear-gradient(90deg, #23384B, #1FA277); -webkit-background-clip:text; background-clip:text; color:transparent; }

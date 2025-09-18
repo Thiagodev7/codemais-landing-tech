@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "./styles/theme.css";
+
+html, body { height: 100%; }
+body { background: #0B1016; color: #E6EDF3; }
+
+.container-tight { @apply mx-auto max-w-7xl px-4; }
